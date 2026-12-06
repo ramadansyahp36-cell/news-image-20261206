@@ -1,6 +1,10 @@
-# The World in One Day — Sunday 6 December 2026
+# news-image-20261206
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261206-blue)](https://make.fun/c/news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/ramadansyahp36-cell/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/ramadansyahp36-cell/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
+The World in One Day — Sunday 6 December 2026
 
 A one-page newspaper front page that sums up the world's news of **Sunday
 6 December 2026**: 30 verified, dated stories across 6 continents, a
@@ -41,3 +45,7 @@ MAKEFUN_OUTPUT_DIR=out node main.ts   # copies entry.png to out/entry.png
 
 AP, Reuters, The New York Times, Xinhua, Al Jazeera, Wall Street Journal,
 CNN, AFP — every story happened, or was first reported, on 6 December 2026.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=0t7eqm1n&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
