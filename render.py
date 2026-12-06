@@ -73,9 +73,10 @@ LEADS = [
      "health officials said. Hamas confirmed the deaths."),
     ("STRAIT OF HORMUZ",
      "HORMUZ BURNS; U.S. PROBES F-16 FRIENDLY FIRE",
-     "Five tankers caught fire in the Strait of Hormuz, Iran said, a day "
-     "after a U.S. F-16 went down nearby. U.S. officials are investigating "
-     "possible friendly fire; the pilot was rescued by a drone boat."),
+     "Iran said five tankers caught fire in the Strait of Hormuz on "
+     "Saturday, a day after a U.S. F-16 went down nearby on Friday. "
+     "U.S. officials said on Sunday they are probing possible friendly "
+     "fire; the pilot was rescued by a drone boat."),
     ("WASHINGTON",
      "SCHUMER TO QUIT IN 2028: \u201cPASS THE TORCH\u201d",
      "Senate Democratic leader Chuck Schumer, 76, will not seek re-election, "
@@ -117,16 +118,16 @@ GRID = [
      "Anthropic and OpenAI research raises fears; NSA urges a shift."),
     ("CHINA", "China tested space missile shield",
      "Reuters: a satellite tried to intercept a missile in October."),
-    ("SPORT", "Taiwan women miss World Cup",
-     "Chinese Taipei lose 1-2 to Ecuador and miss a World Cup place."),
+    ("SPORT", "Ireland women reach World Cup",
+     "Ireland beat Poland 3-0 on aggregate to reach the World Cup."),
     ("PHILIPPINES", "Manila: China fired water cannon",
      "Philippines says a Chinese ship fired on its vessel at sea."),
-    ("FRANCE", "France halves visas for Russians",
-     "Paris cuts the number of tourist visas granted to Russians by half."),
-    ("USA", "Trump signs permits overhaul",
-     "Major energy permitting reform becomes law."),
-    ("USA", "Second Epstein files bill to Trump",
-     "Congress sends another bill on the Epstein files to the president."),
+    ("UKRAINE", "Kyiv power plant hit in dawn strike",
+     "Missiles hit a Kyiv power plant; heating cut in districts."),
+    ("SAUDI ARABIA", "Drone hits Riyadh's Faisaliah Tower",
+     "Drone struck the tower a day after Houthis named it a target."),
+    ("NORTH KOREA", "Kim hails 'best year' with China",
+     "State media: Beijing summit capped best year ever in China ties."),
     ("CONGO", "Ebola deaths pass 6,000",
      "Outbreak toll in Congo tops 6,000 dead."),
     ("CANADA", "Carney: 2030 climate goal missed",
@@ -159,7 +160,7 @@ LEGEND = [
     (13, "Washington: Schumer quits"),
     (14, "Manila: water cannon row"),
     (15, "Sydney: Meta teen ban"),
-    (16, "Paris: visas for Russians halved"),
+    (16, "Pyongyang: Kim hails China year"),
 ]
 
 PINS = {  # number -> (longitude, latitude) of the story's place
@@ -168,14 +169,14 @@ PINS = {  # number -> (longitude, latitude) of the story's place
     7: (120.20, 27.30), 8: (30.52, 50.45), 9: (35.14, 47.84),
     10: (-16.58, 13.45), 11: (-25.67, 37.74), 12: (54.38, 24.45),
     13: (-77.04, 38.90), 14: (120.98, 14.60), 15: (151.21, -33.87),
-    16: (2.35, 48.86),
+    16: (125.75, 39.03),
 }
 
 # Small display nudges (panel pixels) so neighbouring pins do not merge,
 # and so coastal pins sit on the coast as the map is drawn.
-NUDGE = {1: (-7, 5), 2: (8, -7), 3: (-9, -7), 4: (10, -6), 12: (1, 11),
-          8: (2, 4), 9: (14, 10), 7: (-8, 0), 13: (-12, -6), 14: (-6, 0),
-          16: (8, 6)}
+NUDGE = {1: (-7, 5), 2: (6, -10), 3: (-14, -2), 4: (0, -10), 6: (10, -2),
+          12: (1, 11), 8: (2, 4), 9: (16, 2), 7: (-8, 0), 13: (-12, -6),
+          14: (-6, 0), 16: (10, -2)}
 
 
 def robinson(lon, lat):
@@ -238,7 +239,7 @@ def draw_page():
     f_date = font(SERIF, 26)
     d.text((40, 110), "SUNDAY 6 DECEMBER 2026", font=f_date, fill=(255, 255, 255))
     f_bar = font(SANS_B, 12)
-    d.text((984, 115), "30 STORIES  \u2022  17 PLACES  \u2022  6 CONTINENTS",
+    d.text((984, 115), "30 STORIES  \u2022  16 PLACES  \u2022  6 CONTINENTS",
            font=f_bar, fill=(255, 255, 255), anchor="ra")
     rule(d, 26, 146, 998, 1)
 

@@ -4,6 +4,7 @@
 // same input bytes always produce the same output bytes.
 import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 
 const MAX_BYTES = 1048576;
 const MAX_DIM = 1024;
@@ -24,7 +25,7 @@ function pngDimensions(buf: Buffer): { width: number; height: number } {
   return { width, height };
 }
 
-const here = new URL(".", import.meta.url).pathname;
+const here = fileURLToPath(new URL(".", import.meta.url));
 const src = join(here, "entry.png");
 if (!existsSync(src)) fail("entry.png not found next to main.ts");
 
